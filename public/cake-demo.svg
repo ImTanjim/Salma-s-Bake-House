@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a decorated cake</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f8d7da"/>
+    </linearGradient>
+    <linearGradient id="icing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#ffe9df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#background)"/>
+  <circle cx="170" cy="155" r="52" fill="#fff" opacity=".45"/>
+  <circle cx="1010" cy="570" r="76" fill="#fff" opacity=".35"/>
+  <path d="M170 570h860l-65 82H235z" fill="#c9a227" opacity=".75"/>
+  <ellipse cx="600" cy="650" rx="440" ry="36" fill="#4b2e2b" opacity=".12"/>
+  <rect x="260" y="390" width="680" height="180" rx="28" fill="#6c3c39"/>
+  <path d="M260 425q70-55 140 0t140 0 140 0 140 0 120 0v42q-35 45-70 0t-70 0-70 0-70 0-70 0-70 0-70 0-70 0-70 0v-42z" fill="url(#icing)"/>
+  <rect x="370" y="250" width="460" height="160" rx="25" fill="#d9878b"/>
+  <path d="M370 282q55-48 115 0t115 0 115 0 115 0v45q-30 38-58 0t-58 0-58 0-58 0-58 0-58 0-57 0v-45z" fill="url(#icing)"/>
+  <path d="M430 245c0-45 38-72 70-52 15-48 80-53 100-10 33-27 79-6 79 34 39-12 75 13 75 52H430z" fill="#fff"/>
+  <g fill="#c9a227">
+    <circle cx="475" cy="360" r="11"/>
+    <circle cx="545" cy="360" r="11"/>
+    <circle cx="615" cy="360" r="11"/>
+    <circle cx="685" cy="360" r="11"/>
+    <circle cx="755" cy="360" r="11"/>
+    <circle cx="340" cy="500" r="12"/>
+    <circle cx="435" cy="500" r="12"/>
+    <circle cx="530" cy="500" r="12"/>
+    <circle cx="625" cy="500" r="12"/>
+    <circle cx="720" cy="500" r="12"/>
+    <circle cx="815" cy="500" r="12"/>
+    <circle cx="900" cy="500" r="12"/>
+  </g>
+  <g stroke="#c9a227" stroke-linecap="round" stroke-width="9">
+    <path d="M520 228v-68"/>
+    <path d="M600 220v-82"/>
+    <path d="M680 228v-68"/>
+  </g>
+  <g fill="#f3a75d">
+    <path d="M509 158q11-24 22 0-11 20-22 0z"/>
+    <path d="M589 137q11-24 22 0-11 20-22 0z"/>
+    <path d="M669 158q11-24 22 0-11 20-22 0z"/>
+  </g>
+</svg>
