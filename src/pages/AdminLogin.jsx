@@ -65,6 +65,15 @@ export default function AdminLogin() {
           </button>
           <p className="mt-5 text-center text-sm text-brown/60">
             <Link to="/" className="underline hover:text-gold">Return to the storefront</Link>
+            <span className="mx-2 text-brown/30">|</span>
+            <a
+              href={window.location.origin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-gold"
+            >
+              Live Netlify site
+            </a>
           </p>
         </form>
       </main>

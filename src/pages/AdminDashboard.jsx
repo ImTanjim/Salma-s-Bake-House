@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import {
   AlertCircle,
   Check,
+  ExternalLink,
   ImagePlus,
   LogOut,
   PackageCheck,
@@ -206,6 +207,14 @@ export default function AdminDashboard() {
               <p className="mt-2 text-sm text-white/70">Manage your menu, images, and what&apos;s ready to order.</p>
             </div>
             <div className="flex items-center gap-3">
+              <a
+                href="https://salmasbakehouse.netlify.app/admin"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-white/10"
+              >
+                <ExternalLink size={16} /> Netlify admin
+              </a>
               <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2.5 text-sm text-white/90">
                 <UserRound size={16} /> {user?.username || 'Admin'}
               </span>
